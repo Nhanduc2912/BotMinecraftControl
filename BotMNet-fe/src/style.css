@@ -1,0 +1,32 @@
+/* Phủ nền tối và chặn tràn viền ngang */
+html,
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100vw !important;
+  min-height: 100vh !important;
+  background-color: #0f172a !important;
+  overflow-x: hidden !important; /* Xóa sổ thanh cuộn ngang và viền trắng */
+}
+
+/* Đập bỏ cái flex mặc định gây lỗi "sợi bún" của Vite */
+#app {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 100vh !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Tùy chỉnh thanh cuộn */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 4px;
+}
